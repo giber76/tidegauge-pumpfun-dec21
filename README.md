@@ -1,8 +1,14 @@
 # TideGauge — pump.fun 6H paper sprint (Dec 21)
 
+[![make.fun · u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a/giber76/tidegauge-pumpfun-dec21/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a/giber76/tidegauge-pumpfun-dec21/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a)
+
 ![Python](https://img.shields.io/badge/python-3.13-blue)
 ![Paper only](https://img.shields.io/badge/paper--trading-only-green)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
+
+Entered in [Pump.fun 6H Paper Sprint (Dec 21) on make.fun](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a).
 
 A deterministic paper-trading bot for make.fun's `pumpfun-replay/v2`
 harness. No real funds, no network, no clock, no randomness: the bot
